@@ -1,0 +1,27 @@
+.table{
+    border: 1px solid black;
+    width: 700px;
+    margin: 50px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+.tableHead{
+    background-color: black;
+    color: #fff;
+    padding: 6px;
+    font-size: 18px;
+}
+.row{
+    border:1px solid;
+    text-transform: capitalize;
+    padding: 6px;
+    font-size: 16px;
+
+}
+.table tbody tr:nth-child(even) {
+  background-color: #dcdcdc;
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #f2f2f2;
+}

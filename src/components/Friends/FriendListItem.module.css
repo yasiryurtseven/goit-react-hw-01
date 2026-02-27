@@ -1,0 +1,28 @@
+.friendsListItem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #7e7e7e;
+    border-radius: 8px;
+    width: 100px;
+    height: auto;
+    padding: 20px;
+    margin: 20px auto;
+
+}
+.image{
+    width: 48px;
+    
+}
+.name{
+    font-size: 24px;
+    padding: 8px;
+    
+}
+.online{
+    color: green ;
+
+}
+.offline{
+    color: red;
+}
